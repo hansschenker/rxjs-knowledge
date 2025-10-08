@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RxJS interval(1000).pipe(take(4)) Visualizer</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>RxJS Visualizer</h1>
+      <p class="desc"><code>interval(1000).pipe(take(4))</code></p>
+      <div class="stage" id="stage" aria-live="polite" aria-atomic="true"></div>
+      <div class="controls">
+        <button id="btnRun" type="button">Run</button>
+        <button id="btnReset" type="button">Reset</button>
+      </div>
+    </main>
+
+    <!-- RxJS CDN -->
+    <script src="https://unpkg.com/rxjs@7.8.1/dist/bundles/rxjs.umd.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+  </html>
+
